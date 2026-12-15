@@ -1,0 +1,9 @@
+order_id,date,region,product,category,sales_channel,quantity,unit_price,total_revenue
+SO-1001,2026-11-02,West,Wireless Mouse,Electronics,Online,12,24.99,299.88
+SO-1002,2026-11-03,East,Standing Desk Mat,Office Supplies,Offline,5,39.50,197.50
+SO-1003,2026-11-05,South,USB-C Hub,Electronics,Online,8,49.00,392.00
+SO-1004,2026-11-08,North,Thermal Mug,Beverages,Offline,20,15.00,300.00
+SO-1005,2026-11-11,Central,Ergonomic Chair,Furniture,Online,2,249.99,499.98
+SO-1006,2026-11-14,West,Mechanical Keyboard,Electronics,Online,6,89.00,534.00
+SO-1007,2026-11-17,East,Spiral Notebook Pack,Office Supplies,Offline,30,9.25,277.50
+SO-1008,2026-11-20,South,Insulated Water Bottle,Beverages,Online,15,22.00,330.00
