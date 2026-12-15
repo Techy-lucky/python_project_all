@@ -115,5 +115,13 @@ print("-"*40)
 
 sensor_data["days"] = sensor_data["date"].dt.day
 sensor_data["hours"] = sensor_data["date"].dt.hour
+sensor_data["month"] = sensor_data["date"].dt.month
+sensor_data["year"] = sensor_data["date"].dt.year
 
 print(sensor_data)
+print('-'*40)
+
+sensor_data["dateonly"] = sensor_data["date"].dt.date
+daily_average = sensor_data.groupby("dateonly")["Temperature"].mean()
+print(daily_average)
+print('-'*40)
