@@ -125,3 +125,8 @@ sensor_data["dateonly"] = sensor_data["date"].dt.date
 daily_average = sensor_data.groupby("dateonly")["Temperature"].mean()
 print(daily_average)
 print('-'*40)
+
+df.groupby("product"["total_revenue"]).sum().plot(
+    kind="bar",
+    title = "product wise Revenue"
+)
