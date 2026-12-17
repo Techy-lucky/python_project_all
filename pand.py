@@ -126,7 +126,52 @@ daily_average = sensor_data.groupby("dateonly")["Temperature"].mean()
 print(daily_average)
 print('-'*40)
 
-df.groupby("product"["total_revenue"]).sum().plot(
-    kind="bar",
-    title = "product wise Revenue"
+# using line graph 
+
+plt.plot(
+    subjects,
+    sub_avg,
+    color = "green",
+    marker = "o",
+    linestyle = "-",
+    linewidth = 2,
+    markersize = 8
 )
+plt.title("subjects wise average")
+plt.xlabel("subjects")
+plt.ylabel("average marks")
+plt.ylim(0,100)
+plt.grid(True)
+plt.show()
+
+# bar
+
+plt.bar(
+    student,
+    std_avg,
+    color = ["red","blue","green","orange","purple"]
+)
+plt.title("students wise average")
+plt.xlabel("students")
+plt.ylabel("average marks")
+plt.ylim(0,100)
+plt.grid(axis ="y")
+plt.show()
+
+
+# multiple line plot
+
+plt.plot(subjects,marks[0],marker="o",label="lakshit")
+plt.plot(subjects,marks[1],marker="^",label="ram")
+plt.plot(subjects,marks[2],marker="s",label="loobhit")
+plt.plot(subjects,marks[3],marker="<",label="rohan")
+plt.plot(subjects,marks[4],marker=">",label="ramesh")
+
+plt.title("subjects wise student performance")
+plt.xlabel("subjects")
+plt.ylabel("marks")
+
+plt.legend()
+plt.grid(True)
+plt.ylim(0,100)
+plt.show()
